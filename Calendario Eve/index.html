@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario de Eventos Interactivo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calendar-header">
+            <div class="calendar-nav">
+                <button class="nav-btn" id="prevBtn">‹</button>
+                <div class="month-year" id="monthYear"></div>
+                <button class="nav-btn" id="nextBtn">›</button>
+            </div>
+        </div>
+
+        <div class="calendar-grid">
+            <table class="calendar-table">
+                <thead>
+                    <tr>
+                        <th>Dom</th>
+                        <th>Lun</th>
+                        <th>Mar</th>
+                        <th>Mié</th>
+                        <th>Jue</th>
+                        <th>Vie</th>
+                        <th>Sáb</th>
+                    </tr>
+                </thead>
+                <tbody id="calendarBody">
+                </tbody>
+            </table>
+
+            <div class="action-buttons">
+                <button class="btn" id="createEventBtn" >Eventos</button>
+                <button class="btn btn-secondary" id="todayBtn">Ir al dia actual</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Crear Nuevo Evento</h2>
+                <p id="selectedDate"></p>
+            </div>
+            <form id="eventForm">
+                <div class="form-group">
+                    <label for="eventTitle">Título del Evento</label>
+                    <input type="text" id="eventTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="eventTime">Hora</label>
+                    <input type="time" id="eventTime">
+                </div>
+                <div class="form-group">
+                    <label for="eventDescription">Descripción</label>
+                    <textarea id="eventDescription" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="eventCategory">Categoría</label>
+                    <select id="eventCategory">
+                        <option value="personal">Personal</option>
+                        <option value="trabajo">Trabajo</option>
+                        <option value="familia">Familia</option>
+                        <option value="salud">Salud</option>
+                        <option value="otros">Otros</option>
+                    </select>
+                </div>
+                <div class="action-buttons">
+                    <button type="submit" class="btn"> Guardar Evento</button>
+                    <button type="button" class="btn btn-secondary" id="cancelBtn"> Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+     <div id="dayEventsModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <h2>Eventos del Día</h2>
+                <p id="dayEventsDate"></p>
+            </div>
+            <div id="dayEventsList" class="event-list">
+                <!-- Los eventos se cargarán aquí dinámicamente -->
+            </div>
+            <div class="action-buttons">
+                <button class="btn" id="addEventToDay"> Agregar Evento</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+body {
+      background-color: #f2f5f8;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .contenedor-calendario {
+      background-color: #000;
+      color: #fff;
+      margin: 20px auto;
+      padding: 20px;
+      width: 350px;
+      border-radius: 8px;
+    }
+
+    .contenedor-calendario h2 {
+      margin-top: 0;
+    }
+
+    .fila-superior {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .fila-superior select {
+      padding: 5px;
+    }
+
+    .usuario {
+      font-size: 20px;
+      margin-left: 10px;
+    }
+
+    .fecha-seleccionada {
+      margin: 20px 0;
+      font-size: 18px;
+    }
+
+    .tabla-calendario {
+      width: 100%;
+      color: white;
+      border-collapse: collapse;
+    }
+
+    .tabla-calendario th,
+    .tabla-calendario td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    .botones {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+    }
+
+    .boton {
+      background-color: black;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .crear-evento {
+      margin: 30px 0 10px;
+    }
+
+    .popup {
+      background-color: #222;
+      color: white;
+      width: 250px;
+      margin: 0 auto;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    .popup table {
+      width: 100%;
+      color: white;
+      margin-top: 10px;
+    }
+
+    .popup button {
+      margin: 10px auto 0;
+    }
